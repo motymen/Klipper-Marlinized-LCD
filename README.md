@@ -1,7 +1,19 @@
 # Klipper-Marlinized-LCD
 
-Klipper + Moonraker configuration for the Orca 4.1 printer, converted from its
-Marlin 2.1.2.x firmware, with a Marlin-style LCD menu on the MKS MINI 12864.
+I upgraded my 2012 Orca 4.1 printer to Klipper. Klipper is awesome, but its
+stock LCD support is pretty bare-bones, and I wanted to keep operating,
+maintaining, and troubleshooting the printer right from the screen the way I
+used to on Marlin.
+
+So I built a Marlin-style menu for the MKS MINI 12864 (plus a handful of small
+Klipper patches) that brings real day-to-day control back to the LCD: starting,
+pausing, resuming, and stopping prints (with confirmation screens), homing and
+moving axes—even before homing—with a cold-extrude toggle for atomic pulls,
+filament changes, temperature and preheat controls, live tuning (speed, flow,
+fan, and Z babystepping), pressure advance and motion limits, restarting
+Klipper or the firmware, a hardware STOP button (short press to halt, hold 2
+seconds to restart), and Klipper errors and shutdown reasons shown right on the
+display.
 
 The Android phone host that runs this printer is in
 [Klipper-Ondroid](https://github.com/motymen/Klipper-Ondroid).
