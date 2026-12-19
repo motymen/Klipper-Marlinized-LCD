@@ -8,7 +8,7 @@ used to on Marlin.
 So I built a Marlin-style menu for the MKS MINI 12864 (plus a handful of small
 Klipper patches) that brings real day-to-day control back to the LCD: starting,
 pausing, resuming, and stopping prints (with confirmation screens), homing and
-moving axes—even before homing—with a cold-extrude toggle for atomic pulls,
+moving axes, even before homing, with a cold-extrude toggle for atomic pulls,
 filament changes, temperature and preheat controls, live tuning (speed, flow,
 fan, and Z babystepping), pressure advance and motion limits, restarting
 Klipper or the firmware, a hardware STOP button (short press to halt, hold 2
