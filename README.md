@@ -47,8 +47,3 @@ On stock Klipper, remove those options or Klipper will refuse to start with an
 2. Copy the files into `~/printer_data/config/`, keeping `lcd/`.
 3. Make sure `~/printer_data/config/mainsail.cfg` points at mainsail-config's `client.cfg`.
 4. Restart Klipper and Moonraker.
-
-## TODO
-- USB stick printing from the LCD (mount a stick, show "No USB inserted",
-  copy the file to `gcodes` before printing). Postponed; nothing for it is in
-  the code or configs.
